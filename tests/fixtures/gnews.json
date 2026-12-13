@@ -1,0 +1,37 @@
+{
+ "totalArticles": 3,
+ "articles": [
+  {
+   "title": "Infosys wins $1.6 bn deal from UK firm",
+   "description": "d",
+   "content": "c",
+   "url": "https://news.example/infosys-deal",
+   "image": "i",
+   "publishedAt": "2026-12-12T09:30:00Z",
+   "source": {
+    "name": "Example Business",
+    "url": "https://news.example"
+   }
+  },
+  {
+   "title": "Infosys wins $1.6 bn deal from UK firm",
+   "description": "dup",
+   "content": "c",
+   "url": "https://news.example/infosys-deal",
+   "image": "i",
+   "publishedAt": "2026-12-12T09:30:00Z",
+   "source": {
+    "name": "Example Business",
+    "url": "https://news.example"
+   }
+  },
+  {
+   "title": "No date article",
+   "url": "https://news.example/x",
+   "publishedAt": "bad",
+   "source": {
+    "name": "X"
+   }
+  }
+ ]
+}
